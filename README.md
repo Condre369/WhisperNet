@@ -25,7 +25,7 @@ Features
 - Session memory  
   Previously successful connections can be selected and retried with one click.
 
-- File and image sharing  
+- Small file and image sharing  
   Drag-and-drop files or images directly into the chat. Previews are shown to both sender and receiver.
 
 - GIF link previewing  
@@ -52,8 +52,6 @@ How It Works
 4. Encrypted connection established  
    When both codes have been exchanged, the WebRTC channel forms and the chat becomes active.
 
-5. Optional: add more participants  
-   The host may accept additional Reply Codes to add users to the Whisper Room.
 
 Usage
 -----
@@ -72,7 +70,7 @@ WhisperNet is experimental. Do not use it for sensitive or mission-critical comm
 
 Because WebRTC exposes IP addresses between peers, users who do not fully trust their contact should:
 
-- Use a VPN  
+- Use a VPN (Some VPN's do NOT support P2P)  
 - Avoid sharing personal information  
 - Only exchange Invite and Reply Codes with trusted individuals  
 
